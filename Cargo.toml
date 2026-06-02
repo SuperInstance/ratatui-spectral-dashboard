@@ -1,0 +1,22 @@
+[package]
+name = "ratatui-spectral-dashboard"
+version = "0.1.0"
+edition = "2021"
+description = "Spectral graph analysis rendered as a terminal dashboard with Ratatui"
+authors = ["ratatui-spectral"]
+license = "MIT"
+repository = "https://github.com/SuperInstance/ratatui-spectral-dashboard"
+
+[dependencies]
+ratatui = { version = "0.30", features = ["crossterm_0_28"] }
+crossterm = "0.28"
+ndarray = "0.16"
+rand = "0.8"
+rand_distr = "0.4"
+
+[dev-dependencies]
+approx = "0.5"
+
+[profile.release]
+lto = true
+codegen-units = 1
